@@ -9,7 +9,7 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist  -r https://github.com/trblzd/Portfolio.git"
+    "deploy": "gh-pages -d dist -r https://github.com/trblzd/portfolio"
   },
   "dependencies": {
     "react": "^19.2.0",
