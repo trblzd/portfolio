@@ -9,16 +9,18 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist -r https://github.com/trblzd/portfolio"
+    "deploy": "gh-pages -d dist -r https://github.com/trblzd/portfolio",
+    "optimize-images": "node scripts/optimize-images.js"
   },
   "dependencies": {
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
-"devDependencies": {
+  "devDependencies": {
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.1",
+    "sharp": "^0.35.6",
     "vite": "^7.3.1"
   }
 }
