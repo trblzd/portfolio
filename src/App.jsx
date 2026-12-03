@@ -301,8 +301,12 @@ export default function App() {
           <div className="image-gallery">
             {activeSection.fotos.principal && (
               <div className="main-image">
+<<<<<<< HEAD
                 <img src={activeSection.fotos.principal} alt={projectContent.titulo} loading="lazy" 
                   decoding="async" />
+=======
+                <img src={activeSection.fotos.principal} alt={projectContent.titulo} />
+>>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
               </div>
             )}
             
