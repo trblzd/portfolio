@@ -34,6 +34,16 @@ const isExternalOnly = (projectId) => {
   return p && p.linkExterno && (!p.secoes || p.secoes.length === 0);
 };
 
+// Função para embaralhar um array (Algoritmo de Fisher-Yates)
+const shuffleArray = (array) => {
+  const newArray = [...array];
+  for (let i = newArray.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [newArray[i], newArray[j]] = [newArray[j], newArray[i]];
+  }
+  return newArray;
+};
+
 // Componente do botão de voltar ao topo
 const ScrollToTopButton = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -156,6 +166,9 @@ export default function App() {
   const [selectedProjectId, setSelectedProjectId] = useState("busepel");
   const [openSectionIndex, setOpenSectionIndex] = useState(0); 
   const [isFading, setIsFading] = useState(false);
+  
+  // Estado para a galeria embaralhada
+  const [shuffledGallery, setShuffledGallery] = useState([]);
 
   const handleToggleGroup = (groupId) => {
     setOpenGroupId(prev => prev === groupId ? null : groupId);
@@ -191,7 +204,7 @@ export default function App() {
       setOpenSectionIndex(index);
       setIsFading(false);
       
-      // Adicionado o scroll para subcategorias no mobile
+      // Scroll para subcategorias no mobile
       if (window.innerWidth <= 1100) {
         setTimeout(() => {
           const element = document.getElementById('project-details');
@@ -214,6 +227,15 @@ export default function App() {
 
   const activeSection = projectContent.secoes[openSectionIndex] || projectContent.secoes[0];
   
+  // Efeito para embaralhar a galeria quando o projeto ou seção muda
+  useEffect(() => {
+    if (activeSection?.fotos?.galeria) {
+      setShuffledGallery(shuffleArray(activeSection.fotos.galeria));
+    } else {
+      setShuffledGallery([]);
+    }
+  }, [selectedProjectId, openSectionIndex]); // Dependências: muda quando troca projeto ou seção
+
   const validCollaborators = activeSection.colaboradores?.filter(name => name && name.trim() !== "") || [];
   const hasCollaborators = validCollaborators.length > 0;
   const collaboratorsText = validCollaborators.join(", ");
@@ -301,18 +323,15 @@ export default function App() {
           <div className="image-gallery">
             {activeSection.fotos.principal && (
               <div className="main-image">
-<<<<<<< HEAD
                 <img src={activeSection.fotos.principal} alt={projectContent.titulo} loading="lazy" 
                   decoding="async" />
-=======
-                <img src={activeSection.fotos.principal} alt={projectContent.titulo} />
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
               </div>
             )}
             
-            {activeSection.fotos.galeria && activeSection.fotos.galeria.length > 0 && (
+            {/* Renderiza a galeria embaralhada */}
+            {shuffledGallery.length > 0 && (
               <div className="secondary-images-grid">
-                {activeSection.fotos.galeria.map((img, idx) => (
+                {shuffledGallery.map((img, idx) => (
                   <div key={idx} className="secondary-image">
                     <img src={img} alt={`${projectContent.titulo} - ${idx + 1}`} loading="lazy" />
                   </div>

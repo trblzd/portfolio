@@ -88,13 +88,12 @@ export const projetosData = {
         subtitulo: "",
         colaboradores: [""],
         descricao:
-          "Seleção de peças gráficas de diferentes semestres, reunindo exercícios de Imagem Digital, cartaz para os 25 anos do curso de Design e ilustração para a marca SUSi.",
+          "Seleção de peças gráficas de diferentes semestres, reunindo exercícios de Imagem Digital, cartaz para os 25 anos do curso de Design.",
         fotos: {
           principal: "",
           galeria: [
             "images/Digital/neomorf.webp",
             "images/Digital/25ADG.webp",
-            "images/Digital/SUSi 2.webp",
             "images/Digital/ksoo.webp",
           ],
         },
@@ -305,7 +304,7 @@ export const projetosData = {
           galeria: [
             "images/susi/SUSi.webp",
             "images/susi/Frame-1.webp",
-            "images/susi/Frame-12.webp",
+            "images/susi/Frame-2.webp",
             "images/susi/Frame.webp",
           ],
         },
@@ -443,7 +442,6 @@ export const projetosData = {
         descricao:
           "Livro em formato A5 que cruza literatura brasileira e thriller a partir da estrutura rítmica da música Gabriela, equilibrando tensão visual e respiro de leitura.",
         fotos: {
-<<<<<<< HEAD
           principal: "images/Gabriela/gabriela.webp",
           galeria: [
             "images/Gabriela/mockup1.webp",
@@ -453,17 +451,6 @@ export const projetosData = {
             "images/Gabriela/mockup5.webp",
             "images/Gabriela/mockup6.webp",
             "images/Gabriela/mockup7.webp",
-=======
-          principal: "images/Gabriela/gabriela.png",
-          galeria: [
-            "images/Gabriela/mockup1.png",
-            "images/Gabriela/mockup2.png",
-            "images/Gabriela/mockup3.png",
-            "images/Gabriela/mockup4.png",
-            "images/Gabriela/mockup5.png",
-            "images/Gabriela/mockup6.png",
-            "images/Gabriela/mockup7.png",
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
           ],
         },
       },
@@ -471,15 +458,9 @@ export const projetosData = {
   },
   dialogos: {
     titulo: "Diálogos",
-<<<<<<< HEAD
     disciplina: "Design para o Território",
     semestre: "2026/2",
     linkExterno: "https://www.figma.com/deck/8rB8OZud0qsfSeuk90psjq",
-=======
-    disciplina: "",
-    semestre: "",
-    linkExterno: "",
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
     secoes: [
       {
         subtitulo: "",
@@ -490,19 +471,12 @@ export const projetosData = {
           "Maria Eduarda Bachini Pedra",
         ],
         descricao:
-<<<<<<< HEAD
           "Sistema de marca acolhedor e popular para aproximar a universidade de pescadores artesanais da Colônia Z3 e assentadas rurais, traduzindo território e troca horizontal. Atuei principalmente na parte da fotografia, elaboração da apresentação final e nos refinos da identidade visual e materiais da marca.",
         fotos: {
           principal: "images/Dialogos/1.webp",
           galeria: ["images/Dialogos/2.webp", "images/Dialogos/5.webp", "images/Dialogos/13.webp", "images/Dialogos/17.webp", "images/Dialogos/30.webp","images/Dialogos/40.webp",
             "images/Dialogos/31.webp", "images/Dialogos/32.webp", "images/Dialogos/33.webp", "images/Dialogos/34.webp", "images/Dialogos/35.webp", "images/Dialogos/36.webp", "images/Dialogos/37.webp", "images/Dialogos/38.webp", "images/Dialogos/39.webp", "images/Dialogos/50.webp",
           ],
-=======
-          "Sistema de marca acolhedor e popular para aproximar a universidade de pescadores artesanais da Colônia Z3 e assentadas rurais, traduzindo território e troca horizontal.",
-        fotos: {
-          principal: "images/Dialogos/dialogos.png",
-          galeria: [""],
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
         },
       },
     ],

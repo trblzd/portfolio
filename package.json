@@ -16,18 +16,11 @@
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
-<<<<<<< HEAD
   "devDependencies": {
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.1.1",
     "sharp": "^0.35.6",
-=======
-"devDependencies": {
-    "@types/react": "^19.2.7",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^5.1.1",
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
     "vite": "^7.3.1"
   }
 }

@@ -29,53 +29,25 @@ body {
   line-height: 1.4;
   text-transform: lowercase;
   -webkit-font-smoothing: antialiased;
-<<<<<<< HEAD
-  /* Permite o scroll normal da página, essencial para telas HD */
-  overflow-y: auto; 
-  overflow-x: hidden;
-}
-
-/* Container principal ocupa a tela toda e permite scroll */
-.portfolio-container {
-  width: 90%;
-  min-height: 100vh; /* Mudou de height para min-height */
-  margin: 0 auto; 
-  display: flex;
-  flex-direction: column;
-  padding-top: 5vh;
-  padding-bottom: 5vh;
-=======
+  /* Trava a página inteira no Desktop */
   overflow: hidden; 
 }
 
+/* Container principal fixo em 90vh */
 .portfolio-container {
   width: 90%;
   height: 90vh; 
   margin: 5vh auto; 
   display: flex;
   flex-direction: column;
-  overflow: hidden;
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
+  overflow: hidden; /* Impede que o conteúdo vaze do container */
 }
 
 .desktop-grid {
   display: grid;
   grid-template-columns: 22% 20% 48%; 
   gap: 5%; 
-<<<<<<< HEAD
-  align-items: start; /* Alinha no topo, não estica */
-}
-
-/* --- COLUNA ESQUERDA --- */
-.left-col {
-  display: flex;
-  flex-direction: column;
-  /* Removeu a altura fixa e o overflow, agora ela flui com a página */
-}
-
-/* ... (restante dos estilos da coluna esquerda mantidos iguais) ... */
-=======
-  height: 100%; 
+  height: 100%; /* Ocupa toda a altura do portfolio-container */
   align-items: stretch;
 }
 
@@ -84,13 +56,13 @@ body {
   display: flex;
   flex-direction: column;
   height: 100%;
-  overflow-y: auto;
+  overflow-y: auto; /* Scroll interno caso o texto seja muito grande em telas baixas */
 }
 
+/* Esconde a barra de rolagem da esquerda para ficar limpo */
 .left-col::-webkit-scrollbar { display: none; }
 .left-col { -ms-overflow-style: none; scrollbar-width: none; }
 
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
 .content-block {
   display: flex;
   flex-direction: column;
@@ -122,11 +94,7 @@ body {
 }
 
 .brand-area {
-<<<<<<< HEAD
-  margin-top: 48px; /* Espaço garantido antes do logo */
-=======
-  margin-top: auto; 
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
+  margin-top: auto; /* Empurra o logo e contatos para o rodapé da coluna */
   padding-top: 40px;
   padding-bottom: 10px;
   width: 100%;
@@ -161,35 +129,19 @@ body {
   color: var(--body-text);
 }
 
-/* --- COLUNA CENTRAL --- */
+/* --- COLUNA CENTRAL (ACORDEÃO) --- */
 .middle-col {
   display: flex;
   flex-direction: column;
   gap: 12px;
-<<<<<<< HEAD
-=======
   height: 100%;
-  overflow-y: auto;
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
+  overflow-y: auto; /* Scroll interno */
   padding-right: 20px; 
   border-right: 1px solid var(--green-new); 
 }
 
-<<<<<<< HEAD
-/* ... (restante do CSS igual) ... */
-=======
 .middle-col::-webkit-scrollbar { display: none; }
 .middle-col { -ms-overflow-style: none; scrollbar-width: none; }
-
-.section-heading-projetos {
-  font-family: var(--font-heading);
-  font-size: 48px;
-  font-weight: 700;
-  color: var(--heading-default);
-  margin-bottom: 24px;
-  margin-top: 0; 
-  transform: translateY(-5px); 
-}
 
 .accordion-group {
   display: flex;
@@ -277,48 +229,20 @@ body {
 }
 .sub-accordion-header:hover { color: var(--body-text); }
 .sub-accordion-header[aria-expanded="true"] { color: var(--heading-selected); font-weight: 600; }
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
 
-/* --- COLUNA DIREITA --- */
+/* --- COLUNA DIREITA (SCROLL APENAS AQUI) --- */
 .right-col {
   display: flex;
   flex-direction: column;
-<<<<<<< HEAD
-=======
   height: 100%;
-  overflow-y: auto; 
-  padding-right: 20px;
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
+  overflow-y: auto; /* O SEGREDO ESTÁ AQUI: Scroll apenas nesta coluna */
   padding-left: 20px; 
+  padding-right: 20px;
   transition: opacity var(--transition-dissolve);
 }
 
-<<<<<<< HEAD
-.right-col.fading { opacity: 0; }
-
-/* ... (restante do CSS igual) ... */
-
-/* 
-   ====================================================
-   RESPONSIVIDADE E CORREÇÃO PARA TELAS HD (1366x768)
-   ==================================================== 
-*/
-@media (max-width: 1366px) {
-  /* Ajusta os títulos para não quebrarem em telas menores */
-  .section-heading, .project-title, .accordion-header {
-    font-size: 38px; 
-  }
-  
-  .desktop-grid {
-    grid-template-columns: 24% 20% 46%; /* Dá um pouco mais de espaço para a esquerda */
-  }
-}
-
-@media (max-width: 1100px) {
-  .portfolio-container { 
-    width: 100%; 
-=======
-.right-col::-webkit-scrollbar { width: 1px; }
+/* Barra de scroll customizada e fina (2px) para a direita */
+.right-col::-webkit-scrollbar { width: 2px; }
 .right-col::-webkit-scrollbar-track { background: transparent; }
 .right-col::-webkit-scrollbar-thumb { background: var(--green-new); }
 
@@ -373,6 +297,7 @@ body {
   color: var(--heading-default);
 }
 
+/* --- GALERIA DE IMAGENS --- */
 .image-gallery {
   display: flex;
   flex-direction: column;
@@ -393,7 +318,7 @@ body {
   column-count: 2; 
   column-gap: 8px;
   width: 100%;
-  margin-top: 8px
+  margin-top: 8px;
 }
 
 .secondary-image {
@@ -411,30 +336,38 @@ body {
   object-fit: contain; 
 }
 
-/* Responsividade */
+/* 
+   ====================================================
+   RESPONSIVIDADE (MOBILE E TABLET)
+   ==================================================== 
+*/
 @media (max-width: 1100px) {
-  body { overflow: auto; }
+  /* No mobile, destrava a página inteira para rolar normalmente */
+  body { 
+    overflow-y: auto; 
+    overflow-x: hidden; 
+  }
   
   .portfolio-container { 
     width: 100%; 
     height: auto; 
     min-height: 100vh; 
     margin: 0; 
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
     padding: 24px 4.0278%; 
     padding-bottom: 60px; 
+    overflow: visible;
   }
   
-<<<<<<< HEAD
   .desktop-grid { 
     display: flex; 
     flex-direction: column; 
     gap: 48px; 
+    height: auto;
   }
   
-  .left-col { order: 2; }
-  .middle-col { order: 3; border-right: none; padding-right: 0; }
-  .right-col { order: 4; padding-right: 0; padding-left: 0; }
+  .left-col { order: 2; height: auto; overflow: visible; }
+  .middle-col { order: 3; height: auto; overflow: visible; border-right: none; padding-right: 0; }
+  .right-col { order: 4; height: auto; overflow: visible; padding-right: 0; padding-left: 0; }
   
   .brand-area { 
     order: -1; 
@@ -446,36 +379,31 @@ body {
   
   .brand-logo { max-width: 100%; }
   
-  .section-heading, .accordion-header, .project-title, .section-heading-projetos { 
+  .section-heading, .accordion-header, .project-title { 
     transform: none; 
   }
   
   .secondary-images-grid {
     column-count: 1; 
   }
+
+  .right-col::-webkit-scrollbar {
+    display: none; 
+  }
 }
 
-/* --- BOTÃO DE VOLTAR AO TOPO (Corrigido) --- */
-=======
-  .desktop-grid { display: flex; flex-direction: column; height: auto; gap: 48px; }
-  .left-col { order: 2; height: auto; overflow: visible; }
-  .middle-col { order: 3; height: auto; overflow: visible; border-right: none; padding-right: 0; }
-  .right-col { order: 4; height: auto; overflow: visible; padding-right: 0; padding-left: 0; }
-  
-  .brand-area { order: -1; margin-top: 0; padding-top: 0; padding-bottom: 32px; margin-bottom: 32px; }
-  .brand-logo { max-width: 100%; }
-  .right-col::-webkit-scrollbar { display: none; }
-  
-  .section-heading, .accordion-header, .project-title, .section-heading-projetos { transform: none; }
-  
-  /* AQUI ESTÁ A ALTERAÇÃO PARA 1 COLUNA NO MOBILE */
-  .secondary-images-grid {
-    column-count: 1; 
+/* Ajuste para telas HD */
+@media (min-width: 1101px) and (max-width: 1366px) {
+  .section-heading, .project-title, .accordion-header {
+    font-size: 38px; 
   }
-/* ... (seu CSS existente) ... */
+  
+  .desktop-grid {
+    grid-template-columns: 24% 20% 46%; 
+  }
+}
 
 /* --- BOTÃO DE VOLTAR AO TOPO --- */
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
 .scroll-to-top-btn {
   position: fixed;
   bottom: 24px;
@@ -496,10 +424,6 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   transition: transform 0.2s ease, background-color 0.2s ease;
   opacity: 0.9;
-<<<<<<< HEAD
-=======
-  transform: translateY(0); /* Inicia visível se estiver na tela */
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
 }
 
 .scroll-to-top-btn:hover {
@@ -509,13 +433,8 @@ body {
   opacity: 1;
 }
 
-/* Esconde o botão no Desktop */
 @media (min-width: 1101px) {
   .scroll-to-top-btn {
     display: none !important;
   }
-<<<<<<< HEAD
-=======
-}
->>>>>>> 01a600a2c7fb0f8dfc567cf951de8ab72afdf01d
 }
