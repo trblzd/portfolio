@@ -21,12 +21,12 @@ const contactLinks = [
 ];
 
 const projectGroups = [
-  { id: "2026", projects: [{ id: "ciclo", menuLabel: "Identidade Visual: Ciclo" }, { id: "susi", menuLabel: "Identidade Visual: SUSi" }, { id: "fotografia-design", menuLabel: "Fotografia e Design" }, { id: "busepel", menuLabel: "Busepel" }, { id: "gabriela", menuLabel: "Gabriela" }, { id: "dialogos", menuLabel: "Identidade Visual: Diálogos para Bem Viver" }], },
+  { id: "2026", projects: [{ id: "dialogos", menuLabel: "Identidade Visual: Diálogos para Bem Viver" }, { id: "said", menuLabel: "Semana Acadêmica Integrada do Design" }, { id: "ciclo", menuLabel: "Identidade Visual: Ciclo" }, { id: "susi", menuLabel: "Identidade Visual: SUSi" }, { id: "fotografia-design", menuLabel: "Fotografia e Design" }, { id: "petconecta", menuLabel: "Evento Pet Conecta" }, { id: "gabriela", menuLabel: "Gabriela" }, { id: "busepel", menuLabel: "Busepel" }], },
   { id: "2025", projects: [{ id: "luna", menuLabel: "O Mundo Mágico de Luna" }, { id: "anne-green-gables", menuLabel: "Anne de Green Gables" }, { id: "cartoes-postais", menuLabel: "Cartões Postais" }, { id: "trajetorias", menuLabel: "Trajetórias" }, { id: "fotografia", menuLabel: "Fotografia" }, { id: "k-charted", menuLabel: "K-Charted" }, { id: "nerdesign", menuLabel: "NerDesign" }, { id: "labxd", menuLabel: "LabXD" }, { id: "leia", menuLabel: "Léia" }] },
-  { id: "2022", projects: [{ id: "tempo", menuLabel: "Tempo" }, { id: "cartazes", menuLabel: "Cartazes IFSul" }, { id: "tcc", menuLabel: "TCC: Alluga" }] },
+  { id: "2022", projects: [{ id: "cartazes", menuLabel: "Cartazes IFSul" }, { id: "tcc", menuLabel: "TCC: Alluga" }, { id: "tempo", menuLabel: "Tempo" }] },
   { id: "2020", projects: [{ id: "safira", menuLabel: "Chapa Safira GEIF" }] },
   { id: "2019", projects: [{ id: "propaganda", menuLabel: "Propaganda IFSul" }, { id: "last-piece", menuLabel: "The Last Piece" }, { id: "escolha", menuLabel: "Escolha Certa" }] },
-  { id: "acervo", projects: [{ id: "kpop", menuLabel: "K-Pop Album Covers" }, { id: "youtube", menuLabel: "YouTube" }, { id: "portfolio-figma", menuLabel: "Portfólio (Figma)" }, { id: "gt", menuLabel: "GT CarSchool" }, { id: "lab", menuLabel: "Lab" }] }
+  { id: "acervo", projects: [{ id: "kpop", menuLabel: "K-Pop Album Covers" }, { id: "portfolio-figma", menuLabel: "Portfólio (Figma)" }, { id: "gt", menuLabel: "GT CarSchool" }, { id: "youtube", menuLabel: "YouTube" }, { id: "lab", menuLabel: "Lab" }] }
 ];
 
 const isExternalOnly = (projectId) => {

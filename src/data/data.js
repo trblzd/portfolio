@@ -38,7 +38,7 @@ export const projetosData = {
     secoes: [
       {
         subtitulo: "",
-        colaboradores: ["Emanuele Sampaio Rodrigues"],
+        colaboradores: ["Emanuele Sampaio Carvalho"],
         descricao:
           "Revista editorial focada em visualização de dados e infografia sobre as referências ao K-Pop presentes em League of Legends.",
         fotos: {
@@ -109,7 +109,7 @@ export const projetosData = {
       {
         subtitulo: "Fotografias Light Painting",
         colaboradores: [
-          "Emanuele Sampaio Rodrigues",
+          "Emanuele Sampaio Carvalho",
           "Maria Eduarda Bachini Pedra",
           "Liz Treptow D'Oliveira",
           "Jammili Rayane Tessmann",
@@ -139,7 +139,7 @@ export const projetosData = {
           "Kethlyn Bisso do Couto",
           "Kauã Treichel Grutzmann",
           "Maria Eduarda Bachini Pedra",
-          "Emanuele Sampaio Rodrigues",
+          "Emanuele Sampaio Carvalho",
         ],
         descricao:
           "Conjunto de seis peças promocionais com fotografias autorais sem edição digital de luz, contraste ou curvas; atuação no flyer coletivo e no cartaz vertical.",
@@ -174,7 +174,7 @@ export const projetosData = {
         subtitulo: "Fotografia de Gastronomia",
         colaboradores: [
           "Maria Eduarda Bachini Pedra",
-          "Emanuele Sampaio Rodrigues",
+          "Emanuele Sampaio Carvalho",
         ],
         descricao:
           "Cardápio acadêmico para a Zezé de Biscoitos, com composição direta e linguagem alinhada à identidade da marca.",
@@ -190,7 +190,7 @@ export const projetosData = {
       },
       {
         subtitulo: "Livro de História Infantil",
-        colaboradores: ["Emanuele Sampaio Rodrigues"],
+        colaboradores: ["Emanuele Sampaio Carvalho"],
         descricao:
           "Livro infantil autoral que reinterpreta O Menino que se Alimentava de Pesadelos, do universo de Tudo Bem Não Ser Normal.",
         fotos: {
@@ -211,7 +211,7 @@ export const projetosData = {
         subtitulo: "Fotografia e Semiótica",
         colaboradores: [""],
         descricao:
-          "Tradução visual de um ditado popular por meio de fotografia autoral e manipulação digital, com participação de Emanuele Sampaio Rodrigues como modelo.",
+          "Tradução visual de um ditado popular por meio de fotografia autoral e manipulação digital, com participação de Emanuele Sampaio Carvalho como modelo.",
         fotos: {
           principal: "images/FDesign/oll.webp",
           galeria: [
@@ -311,6 +311,53 @@ export const projetosData = {
       },
     ],
   },
+  petconecta: {
+     titulo: "Evento Pet Conecta",
+    disciplina: "",
+    semestre: "2026/2",
+    linkExterno: "",
+    secoes: [
+      {
+        subtitulo: "",
+        colaboradores: [""],
+        descricao:
+          "Evento acadêmico voltado à integração de estudantes e profissionais do pet-saúde Pelotas. Evento contou com uma roda de conversa, apresentação da SUSi e coffee break.",
+        fotos: {
+          principal: "images/petconecta/1.webp",
+          galeria: [
+            "images/petconecta/2.webp",
+            "images/petconecta/3.webp",
+            "images/petconecta/4.webp",
+            "images/petconecta/5.webp",
+            "images/petconecta/6.webp",
+            "images/petconecta/7.webp",
+            "images/petconecta/8.webp",
+          ],
+        },
+      },
+    ],   
+  },
+  said: {
+    titulo: "Semana Acadêmica Integrada do Design",
+    disciplina: "",
+    semestre: "2026/1",
+    linkExterno: "https://www.figma.com/deck/IgdA1DR0h58CsP7KY18lY3",
+    secoes: [
+      {
+        subtitulo: "",
+        colaboradores: [""],
+        descricao:
+          "Workshop ministrado na Semana Acadêmica Integrada do Design, com foco em atalhos e manutenção para dispositivos Windows.",
+        fotos: {
+          principal: "images/said/1.webp",
+          galeria: [
+            "images/said/2.webp",
+            "images/said/3.webp",
+          ],
+        },
+      },
+    ],    
+  },
   nerdesign: {
     titulo: "NerDesign",
     disciplina: "História do Design",
@@ -320,7 +367,7 @@ export const projetosData = {
       {
         subtitulo: "",
         colaboradores: [
-          "Emanuele Sampaio Rodrigues",
+          "Emanuele Sampaio Carvalho",
           "Guilherme Silva dos Santos",
         ],
         descricao:
@@ -466,7 +513,7 @@ export const projetosData = {
         subtitulo: "",
         colaboradores: [
           "Guilherme Silva dos Santos",
-          "Emanuele Sampaio Rodrigues",
+          "Emanuele Sampaio Carvalho",
           "Thaissa Gonzales da Rosa",
           "Maria Eduarda Bachini Pedra",
         ],
