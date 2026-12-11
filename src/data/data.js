@@ -717,4 +717,29 @@ export const projetosData = {
       },
     ],
   },
+  casamental: {
+    titulo: "CasaMental",
+    disciplina: "Design Editorial",
+    semestre: "2026/2",
+    linkExterno: "",
+    secoes: [
+      {
+        subtitulo: "",
+        colaboradores: ["Emanuele Sampaio Carvalho"],
+        descricao:
+          "Jornal mensal contracultural em tabloide (28 × 37 cm, 12 páginas coloridas) que mistura sátira, saúde mental e comportamento sob o comando de Gregory House e Patrick Jane. Combina humor ácido, grid editorial modular e tipografia em Fraunces e Open Sans.",
+        fotos: {
+          principal: "images/Jornal/jornal.webp",
+          galeria: [
+            "images/Jornal/1.webp",
+            "images/Jornal/2.webp",
+            "images/Jornal/3.webp",
+            "images/Jornal/4.webp",
+            "images/Jornal/5.webp",
+            "images/Jornal/6.webp",
+          ],
+        },
+      },
+    ],
+  },
 };
